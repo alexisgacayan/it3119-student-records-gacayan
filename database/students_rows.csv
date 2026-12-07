@@ -1,0 +1,78 @@
+id,created_at,student_no,first_name,last_name,course,year_level,email,course_id,updated_at
+55,2026-08-17 03:26:07.853059+00,2024-0261,Shella Marie,Catolico,BSIT,3,catolicoshella0@gmail.com,1,2026-12-06 12:42:15.530595+00
+77,2026-08-17 03:26:07.853059+00,2024-0432,"Cherry ","Romaldo ","BSIT ",3,cherry romaldo96@gmail .com,1,2026-12-06 12:42:15.530638+00
+1,2026-08-17 03:25:39.894011+00,2025-001,Juan,Dela Cruz,BSIT,1,juan.delacruz@email.com,1,2026-12-06 12:42:15.53059+00
+2,2026-08-17 03:25:39.894011+00,2025-002,Maria,Santos,BSIT,2,maria.santos@email.com,1,2026-12-06 12:42:15.530628+00
+3,2026-08-17 03:25:39.894011+00,2025-003,Carlo,Reyes,BSCS,3,carlo.reyes@email.com,2,2026-12-06 12:42:15.528673+00
+4,2026-08-17 03:25:39.894011+00,2025-004,Angela,Garcia,BSIT,1,angela.garcia@email.com,1,2026-12-06 12:42:15.530618+00
+5,2026-08-17 03:25:39.894011+00,2025-005,Miguel,Torres,BSBA,4,miguel.torres@email.com,3,2026-12-06 12:42:15.532459+00
+6,2026-08-17 03:25:39.894011+00,2026-006,Sofia,Mendoza,BSIT,2,sofia.mendoza@email.com,1,2026-12-06 12:42:15.532446+00
+7,2026-08-17 03:25:39.894011+00,2026-007,Daniel,Cruz,BSCS,3,daniel.cruz@email.com,2,2026-12-06 12:42:15.530572+00
+8,2026-08-17 03:25:39.894011+00,2026-008,Andrea,Ramos,BSIT,4,andrea.ramos@email.com,1,2026-12-06 12:42:15.532437+00
+9,2026-08-17 03:25:39.894011+00,2026-009,Mark,Navarro,BSBA,2,mark.navarro@email.com,3,2026-12-06 12:42:15.532546+00
+10,2026-08-17 03:25:39.894011+00,2026-010,Jasmine,Flores,BSIT,1,jasmine.flores@email.com,1,2026-12-06 12:42:15.532426+00
+11,2026-08-17 03:25:39.894011+00,2026-011,Paolo,Aquino,BSCS,4,paolo.aquino@email.com,2,2026-12-06 12:42:15.530562+00
+12,2026-08-17 03:25:39.894011+00,2026-012,Nicole,Castillo,BSIT,3,nicole.castillo@email.com,1,2026-12-06 12:42:15.532412+00
+13,2026-08-17 03:25:39.894011+00,2026-013,Kevin,Villanueva,BSBA,1,kevin.villanueva@email.com,3,2026-12-06 12:42:15.532533+00
+14,2026-08-17 03:25:39.894011+00,2026-014,Patricia,Morales,BSIT,2,patricia.morales@email.com,1,2026-12-06 12:42:15.531164+00
+15,2026-08-17 03:25:39.894011+00,2026-015,Ryan,Fernandez,BSCS,3,ryan.fernandez@email.com,2,2026-12-06 12:42:15.530551+00
+16,2026-08-17 03:25:39.894011+00,2026-016,Camille,Bautista,BSIT,4,camille.bautista@email.com,1,2026-12-06 12:42:15.531154+00
+17,2026-08-17 03:25:39.894011+00,2026-017,Jerome,Salazar,BSBA,2,jerome.salazar@email.com,3,2026-12-06 12:42:15.532523+00
+18,2026-08-17 03:25:39.894011+00,2026-018,Christine,Rivera,BSIT,1,christine.rivera@email.com,1,2026-12-06 12:42:15.531143+00
+19,2026-08-17 03:25:39.894011+00,2026-019,Joshua,Gonzales,BSCS,4,joshua.gonzales@email.com,2,2026-12-06 12:42:15.53054+00
+20,2026-08-17 03:25:39.894011+00,2026-020,Elaine,Manalo,BSIT,3,elaine.manalo@email.com,1,2026-12-06 12:42:15.531133+00
+21,2026-08-17 03:25:39.894011+00,2026-021,Nathan,Domingo,BSBA,4,nathan.domingo@email.com,3,2026-12-06 12:42:15.532512+00
+22,2026-08-17 03:25:39.894011+00,2026-022,Beatrice,Valdez,BSIT,2,beatrice.valdez@email.com,1,2026-12-06 12:42:15.531124+00
+23,2026-08-17 03:25:39.894011+00,2026-023,Gabriel,Magsaysay,BSCS,1,gabriel.magsaysay@email.com,2,2026-12-06 12:42:15.530521+00
+24,2026-08-17 03:25:39.894011+00,2026-024,Trisha,Lorenzo,BSIT,4,trisha.lorenzo@email.com,1,2026-12-06 12:42:15.531114+00
+25,2026-08-17 03:25:39.894011+00,2026-025,Adrian,Mercado,BSBA,3,adrian.mercado@email.com,3,2026-12-06 12:42:15.532495+00
+26,2026-08-17 03:25:39.894011+00,2026-026,Hannah,Pascual,BSIT,1,hannah.pascual@email.com,1,2026-12-06 12:42:15.531104+00
+27,2026-08-17 03:25:39.894011+00,2026-027,Luis,Sarmiento,BSCS,2,luis.sarmiento@email.com,2,2026-12-06 12:42:15.528703+00
+28,2026-08-17 03:25:39.894011+00,2026-028,Monica,Estrada,BSIT,3,monica.estrada@email.com,1,2026-12-06 12:42:15.531094+00
+29,2026-08-17 03:25:39.894011+00,2026-029,Francis,Padilla,BSBA,4,francis.padilla@email.com,3,2026-12-06 12:42:15.532469+00
+30,2026-08-17 03:25:39.894011+00,2026-030,Isabel,Tan,BSIT,2,isabel.tan@email.com,1,2026-12-06 12:42:15.531082+00
+43,2026-08-17 03:26:07.853059+00,24-0021,Kieth Adrian,Gerona,BSIT,3,Kiethgerona@gmail.com,1,2026-12-06 12:42:15.530951+00
+68,2026-08-17 03:26:07.853059+00,24-0024,"Mary Christ ",Divinagracia,BSIT,3,marychristdivinagracia081@gmail.com,1,2026-12-06 12:42:15.530719+00
+71,2026-08-17 03:26:07.853059+00,24-0028,Jelly,Gilbaliga,BSIT,3,jgilbaliga207@gmail.com,1,2026-12-06 12:42:15.530688+00
+49,2026-08-17 03:26:07.853059+00,24-0029,Laisa Joy,"Dela Cruz ",BSIT,3,delacruzlaisajoy21@gmail.com,1,2026-12-06 12:42:15.53089+00
+34,2026-08-17 03:26:07.853059+00,24-0043,Rey,Casumpang,BSIT,3,rcasumpang679@gmail.com,1,2026-12-06 12:42:15.531042+00
+44,2026-08-17 03:26:07.853059+00,24-0051,"Justin ",Soropia,BSIT,3,soropiajustin95@gmail.com,1,2026-12-06 12:42:15.530941+00
+33,2026-08-17 03:26:07.853059+00,24-0053,Adrian,Valenzuela,BSIT,3,valenzuelaadrian486@gmail.com,1,2026-12-06 12:42:15.531052+00
+45,2026-08-17 03:26:07.853059+00,24-0056,"Jemuel ",Cabrera,BSIT,3,jemuelcabrerajemuel@gmail.com,1,2026-12-06 12:42:15.530931+00
+42,2026-08-17 03:26:07.853059+00,24-0060,"Jerson ",Asentista,BSIT,3,jersonasentista40@gmail.com,1,2026-12-06 12:42:15.530961+00
+64,2026-08-17 03:26:07.853059+00,24-0079,"Loren Angel ","Perio ",BSIT,3,perioangel4@gmail.com,1,2026-12-06 12:42:15.53076+00
+58,2026-08-17 03:26:07.853059+00,24-0092,Harold Jay,"Alejandro ",BSIT,3,alejandroharoldjay16@gmail.com,1,2026-12-06 12:42:15.530821+00
+62,2026-08-17 03:26:07.853059+00,24-0095,John Francis,Cajurao,BSIT,3,cajuraojohnfrancis@gmail.com,1,2026-12-06 12:42:15.530779+00
+40,2026-08-17 03:26:07.853059+00,24-0101,"Jeffrel ",Darroca,BSIT,3,jeffreldarroca62@gmail.com,1,2026-12-06 12:42:15.53098+00
+31,2026-08-17 03:26:07.853059+00,24-0111,Ropear,Celiz,BSIT,3,ropcelz@gmail.com,1,2026-12-06 12:42:15.531072+00
+69,2026-08-17 03:26:07.853059+00,24-0114,"Rubylyn ",Miag-ao," BSIT",3,rubylynmiagao8@gmail.com,1,2026-12-06 12:42:15.530709+00
+73,2026-08-17 03:26:07.853059+00,24-0115,Andrea Ross,Flores,BSIT,3,andrearossgflores33@gmail.com,1,2026-12-06 12:42:15.530668+00
+74,2026-08-17 03:26:07.853059+00,24-0116,Angela,Lazarito,BSIT,3,lazaritoangela810@gmail.com,1,2026-12-06 12:42:15.530658+00
+37,2026-08-17 03:26:07.853059+00,24-0124,"Angel Kyp ",Ladoing,BSIT,3,angelkypladoing7@gmail.com,1,2026-12-06 12:42:15.531013+00
+50,2026-08-17 03:26:07.853059+00,24-0128,Ella Mae,Miranda,BSIT,3,ellamaemiranda9@gmail.com,1,2026-12-06 12:42:15.53088+00
+59,2026-08-17 03:26:07.853059+00,24-0148,Benz Macky,Penarubia,BSIT,3,benzmacky14@gmail.com,1,2026-12-06 12:42:15.530811+00
+39,2026-08-17 03:26:07.853059+00,24-0154,"Kent Bryle ",Neri,BSIT,3,"kneri6309@gmail.com ",1,2026-12-06 12:42:15.530992+00
+61,2026-08-17 03:26:07.853059+00,24-0155,"Kent Anthony ",Daet,BSIT,3,kentanthonydaet00@gmail.com,1,2026-12-06 12:42:15.530789+00
+53,2026-08-17 03:26:07.853059+00,24-0157,Diannie,Lance,BSIT,3,diannielance18@gmail.com,1,2026-12-06 12:42:15.530851+00
+47,2026-08-17 03:26:07.853059+00,24-0160,"Ron Angelo ",Piano,BSIT,3,pianoron998@gmail.com,1,2026-12-06 12:42:15.530912+00
+70,2026-08-17 03:26:07.853059+00,24-0181,"Rafgyric Kyle ","Supresencia ",BSIT,3,kylesupresencia52@gmail.com,1,2026-12-06 12:42:15.530698+00
+36,2026-08-17 03:26:07.853059+00,24-0184,"Mekhaela ","Apellado ",BSIT,3,mekhaelaapellado@gmail.com,1,2026-12-06 12:42:15.531022+00
+32,2026-08-17 03:26:07.853059+00,24-0188,Renmark,Calimpay,BSIT,3,calimpayrenmark@gmail.com,1,2026-12-06 12:42:15.531062+00
+51,2026-08-17 03:26:07.853059+00,24-0190,Jastine Anne,Samsona,BSIT,3,samsonakristineanne@gmail.com,1,2026-12-06 12:42:15.53087+00
+38,2026-08-17 03:26:07.853059+00,24-0224,"Jezreel ",Delobio,BSIT,3,delobiojezreel@gmail.com,1,2026-12-06 12:42:15.531003+00
+56,2026-08-17 03:26:07.853059+00,24-0241,"Alexis Marie ",Gacayan,BSIT,3,alexismariegacayan8@gmail.com,1,2026-12-06 12:42:15.530831+00
+57,2026-08-17 03:26:07.853059+00,24-0242,Killa Mae,Castillano,BSIT,3,castillanokillamae@gmail.com,1,2026-12-06 12:42:15.530584+00
+48,2026-08-17 03:26:07.853059+00,24-0259,Edmarie Camille,Somido,BSIT,3,somidoedmariecamille16@gmail.com,1,2026-12-06 12:42:15.530902+00
+35,2026-08-17 03:26:07.853059+00,24-0291,"Lorieme ","Dagohoy ",BSIT,3,loriemedagohoy92@gmail.com,1,2026-12-06 12:42:15.531032+00
+60,2026-08-17 03:26:07.853059+00,24-0305,John Paul,Panes,BSIT,3,johnpaulzpanes2004@gmail.com,1,2026-12-06 12:42:15.530799+00
+46,2026-08-17 03:26:07.853059+00,24-0318,Fritzy Joy,Paez,BSIT,3,fritzypaez@gmail.ckm,1,2026-12-06 12:42:15.530921+00
+54,2026-08-17 03:26:07.853059+00,24-0380,Leogen,Labor,BSIT,3,leogenlabor7@gmail.com,1,2026-12-06 12:42:15.530841+00
+41,2026-08-17 03:26:07.853059+00,24-0392,Florence,Prondo,BSIT,3,florenceprondo6@gmail.com,1,2026-12-06 12:42:15.530971+00
+52,2026-08-17 03:26:07.853059+00,24-0403,Lance,Cordova,BSIT,3,cordovalance7@gmail.com,1,2026-12-06 12:42:15.530861+00
+72,2026-08-17 03:26:07.853059+00,24-0410,Dannielle Jane,Maduramente,BSIT,3,danniellemaduramente@gmail.com,1,2026-12-06 12:42:15.530678+00
+67,2026-08-17 03:26:07.853059+00,24-0435,Claire Ann,Parreno,"BSIT ",3,claireannparreno20@gmail.com,1,2026-12-06 12:42:15.53073+00
+65,2026-08-17 03:26:07.853059+00,24-0442,Paricia Ann,Daniel,BSIT,3,patriciaanndaniel016@gmail.com,1,2026-12-06 12:42:15.53075+00
+75,2026-08-17 03:26:07.853059+00,25-0140,Zeny,Daquilnea,BSIT,3,daquilneazeny55@gmail.com,1,2026-12-06 12:42:15.530648+00
+76,2026-08-17 03:26:07.853059+00,25-035,"Christian ",Jordan,BSIT,3,christianosanojordan25@gmail.com,1,2026-12-06 12:42:15.530605+00
+66,2026-08-17 03:26:07.853059+00,25-1893,Dj,Lozada,BSIT,3,lozadatjay@gmail.com,1,2026-12-06 12:42:15.53074+00
+63,2026-08-17 03:26:07.853059+00,26-1641,James,"Depaclayon ",BSIT,3,jamesdepaclayon@gmail.com,1,2026-12-06 12:42:15.53077+00

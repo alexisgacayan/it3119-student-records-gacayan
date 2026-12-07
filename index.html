@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Students Record System</title>
+  </head>
+  <body>
+    <main id="app">
+      <h1>Students Record System</h1>
+
+      <section id="auth-section">
+        <h2>Sign In</h2>
+        <form id="login-form">
+          <label>
+            Email
+            <input type="email" id="email-input" required />
+          </label>
+          <label>
+            Password
+            <input type="password" id="password-input" required />
+          </label>
+          <button type="submit">Sign In</button>
+        </form>
+      </section>
+
+      <section id="dashboard-section" hidden>
+        <div id="user-bar">
+          <span id="user-email"></span>
+          <button type="button" id="logout-btn">Sign Out</button>
+        </div>
+
+        <h2>Add Student</h2>
+        <form id="student-form">
+          <label>
+            Student ID / No.
+            <input type="text" id="student-no-input" required />
+          </label>
+          <label>
+            Full Name
+            <input type="text" id="full-name-input" required />
+          </label>
+          <label>
+            Course
+            <select id="course-select"></select>
+          </label>
+          <label>
+            Department
+            <select id="department-select"></select>
+          </label>
+          <button type="submit">Save Student</button>
+        </form>
+
+        <h2>Students</h2>
+        <button type="button" id="refresh-btn">Refresh List</button>
+        <ul id="students-list"></ul>
+
+        <h2>Courses</h2>
+        <ul id="reference-list"></ul>
+      </section>
+
+      <p id="status-message" role="status"></p>
+    </main>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
